@@ -1,2 +1,3 @@
-def main() -> None:
-    print("Hello from google-flights-mcp!")
+from .server import main
+
+__all__ = ["main"]

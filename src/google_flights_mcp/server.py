@@ -463,8 +463,8 @@ async def initialize_airports():
     
     print(f"Initialized with {len(airports)} airports", file=sys.stderr)
 
-# Run the server
-if __name__ == "__main__":
+def main():
+    """Main entry point for the flight planner server."""
     print("Initializing airports database...", file=sys.stderr)
     # Run the initialization in an event loop
     loop = asyncio.get_event_loop()
@@ -479,3 +479,7 @@ if __name__ == "__main__":
         import traceback
         traceback.print_exc(file=sys.stderr)
         sys.exit(1)
+
+# Run the server
+if __name__ == "__main__":
+    main()
